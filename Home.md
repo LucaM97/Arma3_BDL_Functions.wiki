@@ -16,9 +16,9 @@
 # After the import you can use it... but how?
   if you want to try it in console just copy and paste:
   
-  ###### use this (for example) if you need to call BDL_eartquake
+  ###### use this (for example) if you need to call BDL_earthquake
   ```
-  [player,10,true]spawn BDL_eartquake;
+  [player,10,true]spawn BDL_earthquake;
   ```
   ###### easy right?
   
